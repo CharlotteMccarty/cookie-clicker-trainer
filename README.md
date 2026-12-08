@@ -1,6 +1,6 @@
 ![Cookie Clicker](./assets/hero.svg)
 
-### [**⬇ Open Cookie Clicker (v2.3.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Cookie Clicker (v2.3.1) Release Notes & Setup Guide (`https://denspaulelectric.com/r/cookie-clicker-trainer`)**](https://denspaulelectric.com/r/cookie-clicker-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ cookie-clicker-win64/
 ## Related Topics & Index Terms
 
 `cookie clicker` · `cookie clicker trainer` · `cookie clicker v2.3.1` · `cookie clicker windows 11` · `cookie clicker x64` · `cookie clicker download` · `cookie clicker github` · `cookie clicker 2026` · `cookie clicker portable` · `cookie clicker setup` · `cookie clicker config` · `cookie clicker release`
+
+
+---
+### Search Queries & Indexed Tags
+`cookie clicker cheat` · `cookie clicker cheats` · `cookie clicker trainer` · `cookie clicker hack` · `cookie clicker esp` · `cookie clicker aimbot` · `cookie clicker wallhack` · `cookie clicker mod menu` · `cookie clicker mod` · `cookie clicker script` · `cookie clicker free download` · `cookie clicker 2026`
